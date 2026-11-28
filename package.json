@@ -1,14 +1,11 @@
 {
-  "name": "tailwind",
-  "version": "1.0.0",
-  "main": "index.js",
+  "name": "restaur-site",
+  "private": true,
+  "description": "Restaur: restaurant website with online ordering, table booking, events and a staff dashboard. Source lives in app/, the built site is served from the repository root by GitHub Pages.",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "author": "",
-  "license": "ISC",
-  "description": "",
-  "devDependencies": {
-    "tailwindcss": "^3.4.15"
+    "setup": "npm --prefix app install",
+    "dev": "npm --prefix app run dev",
+    "build": "npm --prefix app run build",
+    "preview": "npm --prefix app run preview"
   }
 }
