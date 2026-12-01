@@ -6,6 +6,7 @@ import { useStore } from "../store/store";
 import { useUI } from "../App";
 import { site, hours } from "../data/site";
 import { isOpenAt } from "../lib/utils";
+import BrandMark from "./BrandMark";
 
 const links = [
   { to: "/menu", label: "Menu & Order" },
@@ -18,11 +19,11 @@ const links = [
 
 export function Logo({ light }) {
   return (
-    <Link to="/" className="group flex items-baseline gap-1.5" aria-label="Restaur — home">
+    <Link to="/" className="group flex items-center gap-2.5" aria-label="Restaur — home">
+      <BrandMark light={light} className="h-10 w-10 transition-transform duration-500 group-hover:rotate-12" />
       <span className={`font-display text-3xl font-semibold italic tracking-tight ${light ? "text-cream" : "text-ink"}`}>
         Restaur
       </span>
-      <span className="h-2 w-2 rounded-full bg-saffron transition-transform duration-500 group-hover:scale-150" />
     </Link>
   );
 }
